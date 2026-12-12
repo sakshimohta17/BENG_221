@@ -21,9 +21,6 @@ I fit a 6-equation Michaelis–Menten model with a competitive inhibitor to time
 | k₋₃ | 10.0653 | 0.5332 | 9.0071 – 11.1235 | 10.51% |
 
 <!-- Add your figures here. Save them from the notebook into figures/ -->
-![Fitted model vs. data](figures/fit_vs_data.png)
-![Sensitivity ranking](figures/sensitivity_ranking.png)
-![Confidence intervals](figures/confidence_intervals.png)
 
 ---
 
