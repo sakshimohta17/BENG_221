@@ -73,7 +73,7 @@ BENG_221/
 ## How to run
 
 ```bash
-git clone https://github.com/sakshimohta17/BENG_221.git
+git clone https://github.com/enzyme-kinetics-parameter-estimation.git
 cd BENG_221
 pip install -r requirements.txt
 jupyter notebook BENG_221_Project.ipynb
